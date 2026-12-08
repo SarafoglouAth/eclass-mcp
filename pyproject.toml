@@ -1,0 +1,16 @@
+[project]
+name = "eclass-mcp"
+version = "0.1.0"
+description = "MCP server that lets Claude read your Open eClass courses"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "httpx>=0.29.0",
+    "mcp[cli]>=2.3.0",
+    "openpyxl>=3.1.5",
+    "pypdf>=7.2.0",
+    "python-docx>=1.2.0",
+    "python-dotenv>=1.2.4",
+    "python-pptx>=1.0.2",
+]
